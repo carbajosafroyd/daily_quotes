@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"A wise man makes his own decisions, but an ignorant man mindlessly follows the crowd."*
+> *"As you love yourself, life loves you back."*
 >
-> — **Chinese Proverb**
+> — **Kamal Ravikant**
 
-`November 28, 2026` · [archive](quotes/)
+`November 29, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
