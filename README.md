@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"As you love yourself, life loves you back."*
+> *"Don't explain your philosophy. Embody it."*
 >
-> — **Kamal Ravikant**
+> — **Epictetus**
 
-`November 29, 2026` · [archive](quotes/)
+`November 30, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
