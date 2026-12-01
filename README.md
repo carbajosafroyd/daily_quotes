@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Don't explain your philosophy. Embody it."*
+> *"Storms don't last forever."*
 >
-> — **Epictetus**
+> — **Unknown**
 
-`November 30, 2026` · [archive](quotes/)
+`December 01, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
