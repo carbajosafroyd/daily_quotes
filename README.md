@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Storms don't last forever."*
+> *"First say to yourself what you would be; and then do what you have to do."*
 >
-> — **Unknown**
+> — **Epictetus**
 
-`December 01, 2026` · [archive](quotes/)
+`December 02, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
