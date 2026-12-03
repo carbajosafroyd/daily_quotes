@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"First say to yourself what you would be; and then do what you have to do."*
+> *"Do the hard jobs first. The easy jobs will take care of themselves."*
 >
-> — **Epictetus**
+> — **Dale Carnegie**
 
-`December 02, 2026` · [archive](quotes/)
+`December 04, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
