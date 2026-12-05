@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Do the hard jobs first. The easy jobs will take care of themselves."*
+> *"Give so much away people insist on paying you."*
 >
-> — **Dale Carnegie**
+> — **Jack Butcher**
 
-`December 04, 2026` · [archive](quotes/)
+`December 05, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
