@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Give so much away people insist on paying you."*
+> *"The deeper the truth in a creative work, the longer it will live."*
 >
-> — **Jack Butcher**
+> — **Charlie Chaplin**
 
-`December 05, 2026` · [archive](quotes/)
+`December 06, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
