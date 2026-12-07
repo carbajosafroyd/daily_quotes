@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"The deeper the truth in a creative work, the longer it will live."*
+> *"Make your life a mission - not an intermission."*
 >
-> — **Charlie Chaplin**
+> — **Unknown**
 
-`December 06, 2026` · [archive](quotes/)
+`December 07, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
