@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Make your life a mission - not an intermission."*
+> *"The only reason to be alive is to enjoy it."*
 >
-> — **Unknown**
+> — **Rita Mae Brown**
 
-`December 07, 2026` · [archive](quotes/)
+`December 09, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
