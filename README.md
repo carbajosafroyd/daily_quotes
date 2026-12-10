@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"The only reason to be alive is to enjoy it."*
+> *"Absurdity is the ecstasy of intellectualism."*
 >
-> — **Rita Mae Brown**
+> — **Criss Jami**
 
-`December 09, 2026` · [archive](quotes/)
+`December 10, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
