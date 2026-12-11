@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Absurdity is the ecstasy of intellectualism."*
+> *"Trust, like the soul, never returns once it is gone."*
 >
-> — **Criss Jami**
+> — **Publilius Syrus**
 
-`December 10, 2026` · [archive](quotes/)
+`December 11, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
