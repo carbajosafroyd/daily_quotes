@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Trust, like the soul, never returns once it is gone."*
+> *"The content of your character is your choice. Day by day, what you choose, what you think and what you do is who you become."*
 >
-> — **Publilius Syrus**
+> — **Heraclitus**
 
-`December 11, 2026` · [archive](quotes/)
+`December 12, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
