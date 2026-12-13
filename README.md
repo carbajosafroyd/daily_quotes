@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"The content of your character is your choice. Day by day, what you choose, what you think and what you do is who you become."*
+> *"To live is the rarest thing in the world. Most people exist, that is all."*
 >
-> — **Heraclitus**
+> — **Oscar Wilde**
 
-`December 12, 2026` · [archive](quotes/)
+`December 13, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
