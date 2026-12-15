@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"To live is the rarest thing in the world. Most people exist, that is all."*
+> *"There is no truth except the truth that exists within you. Everything else is what someone is telling you."*
 >
-> — **Oscar Wilde**
+> — **Neale Donald Walsch**
 
-`December 13, 2026` · [archive](quotes/)
+`December 15, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
