@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"There is no truth except the truth that exists within you. Everything else is what someone is telling you."*
+> *"Those who dream by day are cognizant of many things which escape those who dream only by night."*
 >
-> — **Neale Donald Walsch**
+> — **Vincent van Gogh**
 
-`December 15, 2026` · [archive](quotes/)
+`December 16, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
