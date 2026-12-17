@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"There is a wisdom of the head, and there is a wisdom of the heart."*
+> *"Be yourself; everyone else is already taken."*
 >
-> — **Charles Dickens**
+> — **Oscar Wilde**
 
-`December 17, 2026` · [archive](quotes/)
+`December 18, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
