@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Those who dream by day are cognizant of many things which escape those who dream only by night."*
+> *"There is a wisdom of the head, and there is a wisdom of the heart."*
 >
-> — **Vincent van Gogh**
+> — **Charles Dickens**
 
-`December 16, 2026` · [archive](quotes/)
+`December 17, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
