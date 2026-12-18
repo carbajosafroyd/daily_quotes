@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Be yourself; everyone else is already taken."*
+> *"It doesn't matter where you are, you are nowhere compared to where you can go."*
 >
-> — **Oscar Wilde**
+> — **Bob Proctor**
 
-`December 18, 2026` · [archive](quotes/)
+`December 19, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
