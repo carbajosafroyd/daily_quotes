@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"It doesn't matter where you are, you are nowhere compared to where you can go."*
+> *"Don't spend time beating on a wall, hoping to transform it into a door."*
 >
-> — **Bob Proctor**
+> — **Coco Chanel**
 
-`December 19, 2026` · [archive](quotes/)
+`December 20, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
