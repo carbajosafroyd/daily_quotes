@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Don't spend time beating on a wall, hoping to transform it into a door."*
+> *"Things turn out best for the people who make the best of the way things turn out."*
 >
-> — **Coco Chanel**
+> — **John Wooden**
 
-`December 20, 2026` · [archive](quotes/)
+`December 21, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
