@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Things turn out best for the people who make the best of the way things turn out."*
+> *"The pain of parting is nothing to the joy of meeting again."*
 >
-> — **John Wooden**
+> — **Charles Dickens**
 
-`December 21, 2026` · [archive](quotes/)
+`December 22, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
