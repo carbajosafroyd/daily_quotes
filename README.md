@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"The pain of parting is nothing to the joy of meeting again."*
+> *"Learning is a gift, even when pain is your teacher."*
 >
-> — **Charles Dickens**
+> — **Michael Jordan**
 
-`December 22, 2026` · [archive](quotes/)
+`December 23, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
