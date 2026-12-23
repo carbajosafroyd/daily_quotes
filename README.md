@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Learning is a gift, even when pain is your teacher."*
+> *"Memory is the scribe of the soul."*
 >
-> — **Michael Jordan**
+> — **Aristotle**
 
-`December 23, 2026` · [archive](quotes/)
+`December 24, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
