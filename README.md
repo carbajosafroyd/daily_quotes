@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Memory is the scribe of the soul."*
+> *"Whatever is begun in anger, ends in shame."*
 >
-> — **Aristotle**
+> — **Benjamin Franklin**
 
-`December 24, 2026` · [archive](quotes/)
+`December 25, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
