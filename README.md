@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Whatever is begun in anger, ends in shame."*
+> *"Find the game where you can win, and then commit your life to playing it; and play to win."*
 >
-> — **Benjamin Franklin**
+> — **Robert Kiyosaki**
 
-`December 25, 2026` · [archive](quotes/)
+`December 26, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
