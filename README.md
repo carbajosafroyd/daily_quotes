@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Find the game where you can win, and then commit your life to playing it; and play to win."*
+> *"The merit of all things lies in their difficulty."*
 >
-> — **Robert Kiyosaki**
+> — **Alexandre Dumas**
 
-`December 26, 2026` · [archive](quotes/)
+`December 27, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
