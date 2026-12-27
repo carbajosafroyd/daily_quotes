@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"The merit of all things lies in their difficulty."*
+> *"You can often change your circumstances by changing your attitude."*
 >
-> — **Alexandre Dumas**
+> — **Eleanor Roosevelt**
 
-`December 27, 2026` · [archive](quotes/)
+`December 28, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
