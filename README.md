@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"You can often change your circumstances by changing your attitude."*
+> *"If you think adventure is dangerous, try routine; it is lethal."*
 >
-> — **Eleanor Roosevelt**
+> — **Paulo Coelho**
 
-`December 28, 2026` · [archive](quotes/)
+`December 29, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
