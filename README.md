@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"If you think adventure is dangerous, try routine; it is lethal."*
+> *"Great things are not done by impulse, but by a series of small things brought together."*
 >
-> — **Paulo Coelho**
+> — **Vincent van Gogh**
 
-`December 29, 2026` · [archive](quotes/)
+`December 30, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
