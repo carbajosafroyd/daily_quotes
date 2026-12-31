@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Great things are not done by impulse, but by a series of small things brought together."*
+> *"Heart is what separates the good from the great."*
 >
-> — **Vincent van Gogh**
+> — **Michael Jordan**
 
-`December 30, 2026` · [archive](quotes/)
+`December 31, 2026` · [archive](quotes/)
 <!-- QUOTE:END -->
