@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Heart is what separates the good from the great."*
+> *"Judgments prevent us from seeing the good that lies beyond appearances."*
 >
-> — **Michael Jordan**
+> — **Wayne Dyer**
 
-`December 31, 2026` · [archive](quotes/)
+`January 01, 2027` · [archive](quotes/)
 <!-- QUOTE:END -->
