@@ -1,9 +1,9 @@
 # daily quote
 
 <!-- QUOTE:START -->
-> *"Judgments prevent us from seeing the good that lies beyond appearances."*
+> *"We never know the love of a parent till we become parents ourselves."*
 >
-> — **Wayne Dyer**
+> — **Henry Ward Beecher**
 
-`January 01, 2027` · [archive](quotes/)
+`January 02, 2027` · [archive](quotes/)
 <!-- QUOTE:END -->
